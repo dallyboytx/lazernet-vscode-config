@@ -1,0 +1,50 @@
+{
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.fontSize": 14,
+    "editor.fontFamily": "'Fira Code', 'Droid Sans Mono', 'monospace', monospace",
+    "editor.fontLigatures": true,
+    "files.autoSave": "onFocusChange",
+    "terminal.integrated.fontSize": 13,
+    "telemetry.telemetryLevel": "off",
+    "workbench.startupEditor": "none",
+    "editor.inlineSuggest.enabled": true,
+    "claude-dev.anthropicApiKey": "${env:ANTHROPIC_API_KEY}",
+    "cloudcode.gemini.enabled": true,
+    "google.gemini.compactContextThreshold": 0.5,
+    "continue.continueModel": "Ollama - lazernet",
+    "continue.models": [
+        {
+            "title": "lazernet",
+            "provider": "ollama",
+            "model": "lazernet",
+            "apiBase": "http://model:11434"
+        }
+    ],
+    "continue.tabAutocompleteModel": {
+        "title": "lazernet",
+        "provider": "ollama",
+        "model": "lazernet",
+        "apiBase": "http://model:11434"
+    },
+    "workbench.colorCustomizations": {
+        "statusBar.background": "#0c0f12",
+        "statusBar.foreground": "#00b4d8",
+        "statusBarItem.remoteBackground": "#00b4d8",
+        "statusBarItem.remoteForeground": "#0c0f12",
+        "activityBar.background": "#0c0f12",
+        "activityBar.foreground": "#00b4d8",
+        "activityBar.inactiveForeground": "#999999",
+        "sideBar.background": "#0c0f12",
+        "sideBar.border": "#252525",
+        "editor.background": "#0c0f12",
+        "panel.background": "#0c0f12",
+        "panel.border": "#00b4d8",
+        "panelTitle.activeForeground": "#00b4d8",
+        "panelTitle.inactiveForeground": "#999999",
+        "panelTitle.activeBorder": "#00b4d8",
+        "titleBar.activeBackground": "#0c0f12",
+        "titleBar.activeForeground": "#e0e0e0",
+        "menu.selectionBackground": "#00b4d8",
+        "menu.selectionForeground": "#0c0f12"
+    }
+}
